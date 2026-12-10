@@ -1,0 +1,110 @@
+.admin-products {
+  width: 100%;
+}
+
+.admin-products h1 {
+  color: #172337;
+  margin-bottom: 8px;
+}
+
+.products-subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.product-form-card,
+.delete-product-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.product-form-card h2,
+.delete-product-card h2 {
+  color: #172337;
+  margin-bottom: 20px;
+}
+
+.product-form-card form,
+.delete-product-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-form-card label,
+.delete-product-card label {
+  font-weight: bold;
+  color: #444;
+}
+
+.product-form-card input,
+.product-form-card textarea,
+.delete-product-card input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.product-form-card textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.product-form-card input:focus,
+.product-form-card textarea:focus,
+.delete-product-card input:focus {
+  outline: none;
+  border-color: #20b9dc;
+}
+
+.product-form-card button,
+.delete-product-card button {
+  padding: 13px;
+  border: none;
+  border-radius: 6px;
+  background: #20b9dc;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.product-form-card button:hover {
+  background: #159bb9;
+}
+
+.delete-product-card button {
+  background: #dc3545;
+}
+
+.delete-product-card button:hover {
+  background: #bd2130;
+}
+
+.product-success {
+  background: #e4f7eb;
+  color: #18743b;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.product-error {
+  background: #fdeaea;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.product-form-card button:disabled,
+.delete-product-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

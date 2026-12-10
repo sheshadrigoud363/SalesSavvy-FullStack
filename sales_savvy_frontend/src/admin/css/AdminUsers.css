@@ -1,0 +1,97 @@
+.admin-users {
+  width: 100%;
+}
+
+.admin-users h1 {
+  color: #172337;
+  margin-bottom: 8px;
+}
+
+.users-subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.user-search-card,
+.user-details-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.user-search-card h2,
+.user-details-card h2 {
+  color: #172337;
+  margin-bottom: 20px;
+}
+
+.user-search-card form,
+.user-details-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.user-search-card label,
+.user-details-card label {
+  font-weight: bold;
+  color: #444;
+}
+
+.user-search-card input,
+.user-details-card input,
+.user-details-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.user-search-card input:focus,
+.user-details-card input:focus,
+.user-details-card select:focus {
+  outline: none;
+  border-color: #20b9dc;
+}
+
+.user-search-card button,
+.user-details-card button {
+  padding: 13px;
+  border: none;
+  border-radius: 6px;
+  background: #20b9dc;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.user-search-card button:hover,
+.user-details-card button:hover {
+  background: #159bb9;
+}
+
+.user-search-card button:disabled,
+.user-details-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.user-success {
+  background: #e4f7eb;
+  color: #18743b;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.user-error {
+  background: #fdeaea;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}

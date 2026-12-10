@@ -1,0 +1,199 @@
+.admin-business {
+  width: 100%;
+}
+
+.business-heading {
+  margin-bottom: 25px;
+}
+
+.business-heading h1 {
+  color: #172337;
+  margin-bottom: 8px;
+}
+
+.business-heading p {
+  color: #777;
+}
+
+.business-filter-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.business-filter-card h2 {
+  color: #172337;
+  margin-bottom: 20px;
+}
+
+.report-tabs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.report-tabs button {
+  padding: 11px 22px;
+  border: 1px solid #20b9dc;
+  background: white;
+  color: #159bb9;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.report-tabs button.selected {
+  background: #20b9dc;
+  color: white;
+}
+
+.business-filter-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+.business-filter-card label {
+  font-weight: bold;
+  color: #444;
+}
+
+.business-filter-card input,
+.business-filter-card select {
+  padding: 12px;
+  border: 1px solid #d5dce5;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.business-filter-card input:focus,
+.business-filter-card select:focus {
+  outline: none;
+  border-color: #20b9dc;
+}
+
+.business-filter-card form button,
+.overall-button {
+  padding: 13px;
+  background: #20b9dc;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.business-filter-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.overall-button {
+  width: 100%;
+  max-width: 500px;
+}
+
+.business-error,
+.business-message {
+  padding: 13px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.business-error {
+  background: #fdeaea;
+  color: #c62828;
+}
+
+.business-message {
+  background: #e4f7eb;
+  color: #18743b;
+}
+
+.business-result {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.business-result > h2 {
+  color: #172337;
+  margin-bottom: 20px;
+}
+
+.business-summary-card {
+  background: #f4f6f9;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.business-summary-card h3 {
+  color: #777;
+}
+
+.business-summary-card h1 {
+  color: #159bb9;
+  font-size: 30px;
+}
+
+.category-report {
+  margin-top: 30px;
+}
+
+.category-report h2 {
+  color: #172337;
+  margin-bottom: 15px;
+}
+
+.category-report-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.category-report-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f6f9;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.category-report-item strong {
+  color: #159bb9;
+}
+
+.raw-report {
+  margin-top: 25px;
+}
+
+.raw-report summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #159bb9;
+}
+
+.raw-report pre {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f4f6f9;
+  border-radius: 6px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 600px) {
+  .business-filter-card,
+  .business-result {
+    padding: 15px;
+  }
+
+  .business-summary-card h1 {
+    font-size: 24px;
+  }
+}
